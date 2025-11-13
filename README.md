@@ -18,10 +18,6 @@ In this blog, we are going to target the **healthcare domain**, which is very ch
 
 > We will build a complete end-to-end, self-improving Agentic RAG pipeline that generates different design patterns for RAG systems.
 
-All the code is available in my GitHub repository:
-
-[[[[[[[[[[[[[ LINK ]]]]]]]]]]]]
-
 ## Table of Contents
 *   [Knowledge Infrastructure for Medical AI](#knowledge-infrastructure-for-medical-ai)
     *   [Installing the Open-Source Stack](#installing-the-open-source-stack)
