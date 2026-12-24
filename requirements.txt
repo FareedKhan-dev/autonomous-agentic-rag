@@ -1,0 +1,26 @@
+# Core agentic RAG framework (pinned <1.0 for legacy imports such as
+# langchain.text_splitter and langchain_core.pydantic_v1)
+langchain>=0.2.0,<1.0.0
+langchain-community>=0.2.0,<1.0.0
+langchain-core>=0.2.0,<1.0.0
+langgraph>=0.1.0,<1.0.0
+
+# Vector store & data processing
+faiss-cpu>=1.7.4
+duckdb>=0.10.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data sourcing & document parsing
+biopython>=1.81
+pypdf>=3.17.0
+requests>=2.31.0
+
+# Configuration, schemas & typing
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+typing-extensions>=4.7.0
+
+# Visualization & notebook display
+matplotlib>=3.7.0
+ipython>=8.0.0
